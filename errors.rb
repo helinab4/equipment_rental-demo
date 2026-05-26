@@ -1,0 +1,2 @@
+class RentalError < StandardError
+end
