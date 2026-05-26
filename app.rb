@@ -64,3 +64,4 @@ rental2 = Rental.new(
 puts "New rental created:"
 puts "#{user2.name} rented #{camera.name}"
 puts "Status: #{rental2.status}"
+puts "Equipment Rental System Demo Complete"
